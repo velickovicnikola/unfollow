@@ -1,0 +1,15 @@
+# Virtual environment and Python cache
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE settings
+.idea/
+
+# Personal Instagram export data (keep off Git)
+*.json
+*.zip
+
+# Environment variables / secrets
+.env
